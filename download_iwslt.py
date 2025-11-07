@@ -3,7 +3,7 @@ from datasets import load_dataset
 
 # ✅ 从 Hugging Face 缓存加载，而不是 load_from_disk
 print("📦 正在加载 IWSLT2017 (en-de) 数据集（本地缓存）...")
-dataset = load_dataset("IWSLT/iwslt2017", "iwslt2017-en-de", cache_dir=r"C:\Users\jiaok\.cache\huggingface")
+dataset = load_dataset("IWSLT/iwslt2017", "iwslt2017-en-de", cache_dir=r"C:\Users\jiaok\Desktop\transformer_assignment_package\data")
 
 save_dir = "./data/iwslt2017"
 os.makedirs(save_dir, exist_ok=True)
